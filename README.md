@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 System Engineer with 3 years of experience in Windows & IT Infrastructure Administration.
+🔭 System Engineer with 3 years of experience in IT Infrastructure Administration.
 
 ☁️ Exploring AWS Cloud Services and DevOps technologies to build scalable and reliable infrastructure.
 
