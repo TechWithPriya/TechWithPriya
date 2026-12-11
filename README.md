@@ -1,5 +1,15 @@
 # 💫 About Me:
-🔭 I’m currently working on Windows & System Administration with 3 years experience<br>🧑‍🤝‍🧑 I’m looking to collaborate on IT Infrastructure & Cloud projects<br>🤝 I’m looking for help with Cloud Infrastructure & Automation<br>🌱 I’m currently learning Microsoft Azure & PowerShell<br>💬 Ask me about Windows Server, Active Directory, Networking & Microsoft 365<br>⚡ Fun fact: I enjoy building hands-on IT labs and automation projects
+🔭 System Engineer with 3 years of experience in Windows & IT Infrastructure Administration.
+
+☁️ Exploring AWS Cloud Services and DevOps technologies to build scalable and reliable infrastructure.
+
+🤝 Interested in collaborating on AWS Cloud, DevOps, Infrastructure Management & Automation projects.
+
+🌱 Currently enhancing my skills in AWS, Linux, Git, GitHub, Jenkins, Docker & CI/CD pipelines.
+
+💬 Let's connect and discuss Windows Server, Active Directory, Networking, AWS EC2, S3, EBS, IAM & Cloud Infrastructure.
+
+⚡ I believe in learning by doing — building practical labs, solving real-world infrastructure challenges and exploring cloud automation.
 
 
 ## 🌐 Socials:
